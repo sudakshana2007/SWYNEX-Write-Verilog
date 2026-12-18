@@ -1,0 +1,24 @@
+test_id,test_case,expected,observed,pass_fail
+row_T01,practice row,0,0,PASS
+row_T02,practice row,0,0,PASS
+row_T03,practice row,0,0,PASS
+row_T04,practice row,0,0,PASS
+row_T05,practice row,0,0,PASS
+row_T06,practice row,0,0,PASS
+row_T07,practice row,0,0,PASS
+row_T08,practice row,1,1,PASS
+row_T09,practice row,0,0,PASS
+row_T10,practice row,0,0,PASS
+row_T11,practice row,0,0,PASS
+row_T12,practice row,0,0,PASS
+row_T13,practice row,0,0,PASS
+row_T14,practice row,0,0,PASS
+row_T15,practice row,0,0,PASS
+row_T16,practice row,0,0,PASS
+V01,normal input registered after edge,1,1,PASS
+V02,missing input a=U propagates as U,U,U,PASS
+V03,invalid input a=X propagates as X,X,X,PASS
+V04,reset priority q_comb,0,0,PASS
+V05a,sync reset: no change before edge,1,1,PASS
+V05b,sync reset: cleared on edge,0,0,PASS
+V06,enable=0 gives q_reg 0 after edge,0,0,PASS
